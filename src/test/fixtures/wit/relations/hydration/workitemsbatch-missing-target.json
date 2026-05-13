@@ -1,0 +1,18 @@
+{
+  "count": 1,
+  "value": [
+    {
+      "id": 301,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/301",
+      "fields": {
+        "System.Id": 301,
+        "System.Title": "Root 301",
+        "System.State": "Active",
+        "System.WorkItemType": "Feature",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    }
+  ]
+}

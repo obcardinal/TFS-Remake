@@ -1,0 +1,10 @@
+{
+  "queryType": "tree",
+  "queryResultType": "workItemLink",
+  "workItemRelations": [
+    {
+      "target": {
+        "id": 301
+      }
+    }
+  ]

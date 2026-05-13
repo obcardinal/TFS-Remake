@@ -1,0 +1,11 @@
+{
+  "queryType": "flat",
+  "queryResultType": "workItem",
+  "asOf": "2024-02-03T04:05:06Z",
+  "workItems": [
+    {
+      "id": 101,
+      "url": "https://example.invalid/_apis/wit/workItems/101"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Build outputs
+build/
+out/
+target/
+
+# Java artifacts
+*.class
+
+# IntelliJ project files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+

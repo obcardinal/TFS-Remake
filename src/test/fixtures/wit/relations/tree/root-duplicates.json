@@ -1,0 +1,46 @@
+{
+  "queryType": "tree",
+  "queryResultType": "workItemLink",
+  "asOf": "2024-02-03T04:05:06Z",
+  "workItemRelations": [
+    {
+      "target": {
+        "id": 301,
+        "url": "https://example.invalid/_apis/wit/workItems/301"
+      }
+    },
+    {
+      "source": {
+        "id": 301,
+        "url": "https://example.invalid/_apis/wit/workItems/301"
+      },
+      "target": {
+        "id": 302,
+        "url": "https://example.invalid/_apis/wit/workItems/302"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Forward"
+    },
+    {
+      "source": {
+        "id": 301,
+        "url": "https://example.invalid/_apis/wit/workItems/301"
+      },
+      "target": {
+        "id": 302,
+        "url": "https://example.invalid/_apis/wit/workItems/302"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Forward"
+    },
+    {
+      "source": {
+        "id": 302,
+        "url": "https://example.invalid/_apis/wit/workItems/302"
+      },
+      "target": {
+        "id": 303,
+        "url": "https://example.invalid/_apis/wit/workItems/303"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Forward"
+    }
+  ]
+}

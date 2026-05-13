@@ -1,0 +1,110 @@
+<idea-plugin>
+  <id>TFS.Remake</id>
+  <idea-version since-build="193.6911" until-build="223.*"/>
+  <version>2026.0.1</version>
+  <name>TFS Remake</name>
+  <description>
+      <![CDATA[
+      Maintained, source-owned remake of the Team Foundation Version Control integration for IntelliJ-based IDEs.
+      <ul>
+      <li>Preserves the existing TFS/TFVC user-visible integration surface while shipping as the standalone TFS Remake plugin.</li>
+      <li>Uses REST-first Azure DevOps TFVC/WIT clients for migrated server management, history, diff/content, annotation, labels, changesets, Work Item queries, selected updates, and safe file-level add/edit/delete check-in paths.</li>
+      <li>Adds explicit project-local mappings, source-owned local state markers, .tfignore traversal, PasswordSafe-backed PAT/Bearer/Microsoft Entra SSO credentials, bounded retry/paging, and redacted diagnostics.</li>
+      <li>Keeps legacy SOAP/workspace behavior only as a compatibility boundary for unsupported or not-yet-migrated TFVC flows.</li>
+      <li>Does not claim full original-plugin parity for checkout execution, real workspace management, true local-version table mutation, standard Incoming, rename/branch/merge/lock/label mutation, policy override/evaluation parity, or native/NTLM auth modernization.</li>
+      </ul>
+
+      TFS Remake is a TFVC plugin, not a Git migration layer.
+      ]]>
+  </description>
+  <category>VCS Integration</category>
+  <depends>com.intellij.modules.vcs</depends>
+
+  <vendor>Oleksandr Beschasnyi</vendor>
+
+  <resource-bundle>org.jetbrains.tfsIntegration.core.TFSBundle</resource-bundle>
+
+  <extensionPoints>
+    <extensionPoint qualifiedName="TFS.checkinPolicy" interface="org.jetbrains.tfsIntegration.checkin.PolicyBase"/>
+  </extensionPoints>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <applicationService serviceImplementation="org.jetbrains.tfsIntegration.core.configuration.TFSConfigurationManager"/>
+    <applicationService serviceImplementation="org.jetbrains.tfsIntegration.core.TfsSdkManager"/>
+
+    <checkoutProvider implementation="org.jetbrains.tfsIntegration.core.TFSCheckoutProvider"/>
+    <search.projectOptionsTopHitProvider implementation="org.jetbrains.tfsIntegration.core.configuration.TFSOptionsTopHitProvider"/>
+    <vcs name="TFS" vcsClass="org.jetbrains.tfsIntegration.core.TFSVcs" displayName="TFS"/>
+    <vcsCheckinHandlerFactory implementation="org.jetbrains.tfsIntegration.core.TFSCheckinHandlerFactory"/>
+    <editorNotificationProvider implementation="org.jetbrains.tfsIntegration.actions.UpdateFileEditorNotificationProvider"/>
+
+    <projectService serviceImplementation="org.jetbrains.tfsIntegration.core.TFSProjectConfiguration"/>
+  </extensions>
+
+  <actions>
+    <group id="TfsGlobalGroup" class="org.jetbrains.tfsIntegration.core.TFSGroup" popup="true" text="TFS">
+      <add-to-group group-id="VcsGroups" anchor="last"/>
+    </group>
+
+    <group id="TfsFilePopupGroup" popup="true" class="org.jetbrains.tfsIntegration.core.TFSGroup" text="TFS">
+      <add-to-group group-id="VcsGroup" anchor="last"/>
+    </group>
+
+    <group id="TfsGroup" text="TFS">
+      <separator/>
+      <reference ref="ChangesView.AddUnversioned"/>
+      <reference id="CheckinFiles"/>
+      <reference id="UpdateFiles"/>
+      <action id="Tfs.UpdateFile" class="org.jetbrains.tfsIntegration.actions.UpdateFileAction"
+              text="_Update File from TFS..."
+              description="Get the latest server version for the selected TFS file"/>
+      <reference id="IntegrateFiles"/>
+      <reference id="CheckStatusForFiles"/>
+      <separator/>
+      <separator/>
+      <reference id="ChangesView.Revert"/>
+      <separator/>
+      <action id="Tfs.Checkout" class="org.jetbrains.tfsIntegration.actions.CheckoutAction" text="_Edit"/>
+      <action id="Tfs.RemoveFromTfs" class="org.jetbrains.tfsIntegration.actions.RemoveFromTfsAction"
+              text="_Remove from TFS (Keep Local)"
+              description="Mark selected local-workspace files as unversioned in TFS without deleting local files">
+        <add-to-group group-id="ChangesViewPopupMenu" relative-to-action="$Delete" anchor="before"/>
+        <add-to-group group-id="ProjectViewPopupMenuModifyGroup" relative-to-action="$Delete" anchor="before"/>
+      </action>
+      <action id="Tfs.Branch" class="org.jetbrains.tfsIntegration.actions.BranchAction" text="_Branch..."/>
+      <action id="Tfs.MergeChanges" class="org.jetbrains.tfsIntegration.actions.MergeBranchAction" text="_Merge Branch Changes..."/>
+      <separator/>
+      <action id="Tfs.Label" class="org.jetbrains.tfsIntegration.actions.LabelAction" text="Apply _Label..."/>
+      <separator/>
+      <action id="Tfs.Lock" class="org.jetbrains.tfsIntegration.actions.LockAction" text="L_ock/Unlock..."/>
+      <separator/>
+      <reference id="Compare.SameVersion"/>
+      <reference id="Compare.LastVersion"/>
+      <reference id="Compare.Selected"/>
+      <reference id="Vcs.ShowTabbedFileHistory"/>
+      <reference id="Vcs.ShowHistoryForBlock"/>
+      <reference id="Annotate"/>
+      <reference id="ChangesView.Browse"/>
+      <separator/>
+      <action id="TFS.RestChangesets" class="org.jetbrains.tfsIntegration.actions.RestCommittedChangesMetadataAction"
+              text="TFVC REST _Changesets..."
+              description="List TFVC changeset metadata through REST"/>
+      <separator/>
+      <action id="Tfs.ItemInfo" class="org.jetbrains.tfsIntegration.actions.ItemInfoAction" text="V_ersion Control Information..."/>
+      <add-to-group group-id="TfsGlobalGroup" anchor="last"/>
+      <add-to-group group-id="TfsFilePopupGroup" anchor="last"/>
+      <separator/>
+      <action id="TFS.ManageWorkspaces" text="Edit _Configuration..."
+              description="Change Team Foundation Servers and workspaces configuration"
+              class="org.jetbrains.tfsIntegration.actions.TfsEditConfigurationAction"/>
+    </group>
+
+    <group id="TfsTreePopupMenu">
+    </group>
+
+    <action id="TFS.CreateVirtualFolder" text="Create _Folder..." description="Create folder on server"
+            class="org.jetbrains.tfsIntegration.ui.servertree.CreateVirtualFolderAction" icon="AllIcons.Actions.NewFolder">
+      <add-to-group group-id="TfsTreePopupMenu" anchor="first"/>
+    </action>
+  </actions>
+</idea-plugin>

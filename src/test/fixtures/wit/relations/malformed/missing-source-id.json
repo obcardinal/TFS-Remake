@@ -1,0 +1,16 @@
+{
+  "queryType": "tree",
+  "queryResultType": "workItemLink",
+  "workItemRelations": [
+    {
+      "source": {
+        "url": "https://example.invalid/_apis/wit/workItems/301"
+      },
+      "target": {
+        "id": 302,
+        "url": "https://example.invalid/_apis/wit/workItems/302"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Forward"
+    }
+  ]
+}

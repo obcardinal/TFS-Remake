@@ -1,0 +1,165 @@
+{
+  "count": 12,
+  "value": [
+    {
+      "id": 101,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/101",
+      "fields": {
+        "System.Id": 101,
+        "System.Title": "Источник 101",
+        "System.State": "Active",
+        "System.WorkItemType": "User Story",
+        "System.Reason": "New",
+        "System.Rev": 1,
+        "System.AssignedTo": {
+          "displayName": "Тестовый Пользователь",
+          "uniqueName": "tester@example.invalid"
+        }
+      }
+    },
+    {
+      "id": 102,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/102",
+      "fields": {
+        "System.Id": 102,
+        "System.Title": "Child 102",
+        "System.State": "Active",
+        "System.WorkItemType": "Task",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 103,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/103",
+      "fields": {
+        "System.Id": 103,
+        "System.Title": "Child 103",
+        "System.State": "Active",
+        "System.WorkItemType": "Task",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 200,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/200",
+      "fields": {
+        "System.Id": 200,
+        "System.Title": "Source 200",
+        "System.State": "Active",
+        "System.WorkItemType": "Feature",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 201,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/201",
+      "fields": {
+        "System.Id": 201,
+        "System.Title": "Target 201",
+        "System.State": "Active",
+        "System.WorkItemType": "Task",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 301,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/301",
+      "fields": {
+        "System.Id": 301,
+        "System.Title": "Root 301",
+        "System.State": "Active",
+        "System.WorkItemType": "Feature",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 302,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/302",
+      "fields": {
+        "System.Id": 302,
+        "System.Title": "Duplicate child 302",
+        "System.State": "Active",
+        "System.WorkItemType": "Task",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 303,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/303",
+      "fields": {
+        "System.Id": 303,
+        "System.Title": "Grandchild 303",
+        "System.State": "Active",
+        "System.WorkItemType": "Task",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 401,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/401",
+      "fields": {
+        "System.Id": 401,
+        "System.Title": "Блокер 401",
+        "System.State": "Active",
+        "System.WorkItemType": "Bug",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 402,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/402",
+      "fields": {
+        "System.Id": 402,
+        "System.Title": "Зависимость 402",
+        "System.State": "Active",
+        "System.WorkItemType": "Task",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 500,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/500",
+      "fields": {
+        "System.Id": 500,
+        "System.Title": "Boundary 500",
+        "System.State": "Active",
+        "System.WorkItemType": "Task",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    },
+    {
+      "id": 501,
+      "rev": 1,
+      "url": "https://example.invalid/_apis/wit/workItems/501",
+      "fields": {
+        "System.Id": 501,
+        "System.Title": "Boundary 501",
+        "System.State": "Active",
+        "System.WorkItemType": "Task",
+        "System.Reason": "New",
+        "System.Rev": 1
+      }
+    }
+  ]
+}

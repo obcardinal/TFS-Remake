@@ -1,0 +1,54 @@
+{
+  "queryType": "oneHop",
+  "queryResultType": "workItemLink",
+  "asOf": "2024-02-03T04:05:06Z",
+  "workItemRelations": [
+    {
+      "source": {
+        "id": 200,
+        "url": "https://example.invalid/_apis/wit/workItems/200"
+      },
+      "target": {
+        "id": 201,
+        "url": "https://example.invalid/_apis/wit/workItems/201"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Forward",
+      "url": "https://example.invalid/_apis/wit/workItems/200/relations/201"
+    },
+    {
+      "source": {
+        "id": 101,
+        "url": "https://example.invalid/_apis/wit/workItems/101"
+      },
+      "target": {
+        "id": 103,
+        "url": "https://example.invalid/_apis/wit/workItems/103"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Forward",
+      "url": "https://example.invalid/_apis/wit/workItems/101/relations/103"
+    },
+    {
+      "source": {
+        "id": 101,
+        "url": "https://example.invalid/_apis/wit/workItems/101"
+      },
+      "target": {
+        "id": 102,
+        "url": "https://example.invalid/_apis/wit/workItems/102"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Forward",
+      "url": "https://example.invalid/_apis/wit/workItems/101/relations/102"
+    },
+    {
+      "source": {
+        "id": 300,
+        "url": "https://example.invalid/_apis/wit/workItems/300"
+      },
+      "target": {
+        "id": 0,
+        "url": "https://example.invalid/_apis/wit/workItems/0"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Forward"
+    }
+  ]
+}

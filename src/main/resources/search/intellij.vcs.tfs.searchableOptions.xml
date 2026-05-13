@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<options>
+  <configurable id="preferences.keymap" configurable_name="Keymap">
+    <option name="" path="ActionManager" hit="" />
+    <option name="apply" path="ActionManager" hit="Apply Label..." />
+    <option name="label" path="ActionManager" hit="Apply Label..." />
+    <option name="branch" path="ActionManager" hit="Branch..." />
+    <option name="and" path="ActionManager" hit="Change Team Foundation Servers and workspaces configuration" />
+    <option name="change" path="ActionManager" hit="Change Team Foundation Servers and workspaces configuration" />
+    <option name="configuration" path="ActionManager" hit="Change Team Foundation Servers and workspaces configuration" />
+    <option name="foundation" path="ActionManager" hit="Change Team Foundation Servers and workspaces configuration" />
+    <option name="servers" path="ActionManager" hit="Change Team Foundation Servers and workspaces configuration" />
+    <option name="team" path="ActionManager" hit="Change Team Foundation Servers and workspaces configuration" />
+    <option name="workspaces" path="ActionManager" hit="Change Team Foundation Servers and workspaces configuration" />
+    <option name="create" path="ActionManager" hit="Create Folder..." />
+    <option name="folder" path="ActionManager" hit="Create Folder..." />
+    <option name="create" path="ActionManager" hit="Create folder on server" />
+    <option name="folder" path="ActionManager" hit="Create folder on server" />
+    <option name="on" path="ActionManager" hit="Create folder on server" />
+    <option name="server" path="ActionManager" hit="Create folder on server" />
+    <option name="edit" path="ActionManager" hit="Edit" />
+    <option name="configuration" path="ActionManager" hit="Edit Configuration..." />
+    <option name="edit" path="ActionManager" hit="Edit Configuration..." />
+    <option name="lock" path="ActionManager" hit="Lock/Unlock..." />
+    <option name="unlock" path="ActionManager" hit="Lock/Unlock..." />
+    <option name="branch" path="ActionManager" hit="Merge Branch Changes..." />
+    <option name="changes" path="ActionManager" hit="Merge Branch Changes..." />
+    <option name="merge" path="ActionManager" hit="Merge Branch Changes..." />
+    <option name="tfs" path="ActionManager" hit="TFS" />
+    <option name="control" path="ActionManager" hit="Version Control Information..." />
+    <option name="information" path="ActionManager" hit="Version Control Information..." />
+    <option name="version" path="ActionManager" hit="Version Control Information..." />
+  </configurable>
+  <configurable id="vcs.TFS" configurable_name="TFS">
+    <option name="" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="be" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="for" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="individual" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="may" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="note" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="overridden" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="project" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="settings" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="team" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="these" hit="(Note: these settings may be overridden for individual team project)" />
+    <option name="checkin" hit="Checkin policies compatibility" />
+    <option name="compatibility" hit="Checkin policies compatibility" />
+    <option name="policies" hit="Checkin policies compatibility" />
+    <option name="evaluate" hit="Evaluate Team Explorer policies" />
+    <option name="explorer" hit="Evaluate Team Explorer policies" />
+    <option name="policies" hit="Evaluate Team Explorer policies" />
+    <option name="team" hit="Evaluate Team Explorer policies" />
+    <option name="evaluate" hit="Evaluate Teamprise policies" />
+    <option name="policies" hit="Evaluate Teamprise policies" />
+    <option name="teamprise" hit="Evaluate Teamprise policies" />
+    <option name="manage" hit="Manage..." />
+    <option name="passwords" hit="Passwords" />
+    <option name="passwords" hit="Reset Saved Passwords" />
+    <option name="reset" hit="Reset Saved Passwords" />
+    <option name="saved" hit="Reset Saved Passwords" />
+    <option name="and" hit="Servers and workspaces" />
+    <option name="servers" hit="Servers and workspaces" />
+    <option name="workspaces" hit="Servers and workspaces" />
+    <option name="tfs" hit="TFS" />
+    <option name="http" hit="Use HTTP Proxy settings" />
+    <option name="proxy" hit="Use HTTP Proxy settings" />
+    <option name="settings" hit="Use HTTP Proxy settings" />
+    <option name="use" hit="Use HTTP Proxy settings" />
+    <option name="about" hit="Warn about not installed policies" />
+    <option name="installed" hit="Warn about not installed policies" />
+    <option name="not" hit="Warn about not installed policies" />
+    <option name="policies" hit="Warn about not installed policies" />
+    <option name="warn" hit="Warn about not installed policies" />
+  </configurable>
+</options>

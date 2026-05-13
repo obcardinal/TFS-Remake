@@ -1,0 +1,23 @@
+{
+  "queryType": "one-hop",
+  "queryResultType": "workItemLink",
+  "asOf": "2024-02-03T04:05:06Z",
+  "workItemRelations": [
+    {
+      "source": {
+        "id": 401,
+        "url": "https://example.invalid/_apis/wit/workItems/401"
+      },
+      "target": {
+        "id": 402,
+        "url": "https://example.invalid/_apis/wit/workItems/402"
+      },
+      "rel": "Custom.LinkTypes.Blocked-Forward",
+      "url": "https://example.invalid/_apis/wit/workItems/401/relations/402",
+      "attributes": {
+        "name": "Блокирует",
+        "comment": "Причина #1 + 50%"
+      }
+    }
+  ]
+}
